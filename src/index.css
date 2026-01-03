@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root {
+  /* Base */
+  --bg: 12 12 14;
+  --fg: 244 244 245;
+
+  /* Surface */
+  --card: 20 20 24;
+  --border: 45 45 55;
+
+  /* Accent (lo ajustamos en 5.1) */
+  --accent: 168 85 247; /* cian por defecto */
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background: rgb(var(--bg));
+  color: rgb(var(--fg));
+}
+
+/* Sutil “industrial grid / haze” */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(
+      800px 400px at 20% 10%,
+      rgba(var(--accent) / 0.1),
+      transparent 60%
+    ),
+    radial-gradient(
+      900px 500px at 80% 0%,
+      rgba(255 255 255 / 0.06),
+      transparent 55%
+    ),
+    linear-gradient(to bottom, rgba(255 255 255 / 0.03), transparent 30%),
+    repeating-linear-gradient(
+      to right,
+      rgba(255 255 255 / 0.03) 0px,
+      rgba(255 255 255 / 0.03) 1px,
+      transparent 1px,
+      transparent 90px
+    );
+  mix-blend-mode: screen;
+  opacity: 0.9;
+}
