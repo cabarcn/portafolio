@@ -1,23 +1,18 @@
 import { useMemo } from "react";
 import type { Locale } from "../content/i18n";
-import type {
-  Project,
-  ProjectCategory,
-  ProjectStatus,
-} from "../content/projects";
-
-type Filters = {
-  q: string;
-  category: ProjectCategory | "all";
-  status: ProjectStatus | "all";
-  tags: string[];
-};
+import type { ProjectsFiltersState } from "../content/projects-filter";
+import type { ProjectCategory, ProjectStatus } from "../content/projects";
 
 type Props = {
   locale: Locale;
-  projects: Project[];
-  value: Filters;
-  onChange: (next: Filters) => void;
+  // No dependemos de allProjects aquí: recibimos el array por props.
+  projects: {
+    category: ProjectCategory;
+    status: ProjectStatus;
+    tags: string[];
+  }[];
+  value: ProjectsFiltersState;
+  onChange: (next: ProjectsFiltersState) => void;
   onClear: () => void;
 };
 
@@ -103,6 +98,7 @@ export default function ProjectsFilters({
       ? value.tags.filter((t) => t !== tag)
       : [...value.tags, tag];
 
+    // Importante: preserva sort (y cualquier campo extra) con ...value
     onChange({ ...value, tags: next });
   };
 
