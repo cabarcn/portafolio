@@ -1,138 +1,75 @@
-# Cristopher Abarca — Portfolio Profesional
+# Portafolio
 
-Portafolio profesional de **Cristopher Abarca**, enfocado en **Backend Development, Data Engineering, Integración de IA y Arquitectura de Datos**.  
-Este sitio presenta proyectos reales, hackatones, soluciones de datos y experiencia técnica aplicada a problemas del mundo real.
+Sitio personal diseñado para presentar perfil profesional, proyectos destacados y forma de trabajo de manera clara, ordenada y visualmente cuidada.
 
-🔗 **Demo en vivo:** (próximamente)  
-📄 **CV:** disponible en el sitio  
-📍 **Ubicación:** Santiago, Chile  
-🌐 **Modalidad:** Remoto / Presencial / Híbrido
+## Objetivo del proyecto
 
----
+Este repositorio no busca solo mostrar una web personal, sino construir una vitrina profesional coherente con el tipo de trabajo que se quiere conseguir: desarrollo web, backend, datos y soluciones digitales con criterio técnico y enfoque práctico.
 
-## 🚀 Perfil Profesional
+## Qué comunica
 
-Desarrollador con fuerte orientación a **backend y data**, especializado en:
+- perfil profesional y stack principal
+- proyectos relevantes con mejor contexto
+- experiencia y áreas de interés
+- una presencia digital más clara para procesos laborales y freelance
 
-- Modelamiento y diseño de **Data Warehouses**
-- Procesos **ETL / ELT**
-- Integración de sistemas y APIs
-- Arquitecturas backend escalables
-- Soluciones basadas en **datos e inteligencia artificial**
+## Problema que resuelve
 
-Experiencia destacada en **hackatones tecnológicas**, incluyendo proyectos **ganadores**, y formación formal a través de un **Bootcamp de Data Engineering**.
+Muchos portafolios muestran demasiada estética y poco contenido útil, o al revés: mucho texto técnico sin una presentación convincente. Este proyecto busca equilibrar ambas cosas, dando contexto a los proyectos sin caer en sobreventa.
 
----
+## Arquitectura y stack
 
-## 🧠 Áreas de Especialización
+El proyecto está desarrollado como una aplicación frontend moderna.
 
-- **Backend Development**
-
-  - APIs REST
-  - Lógica de negocio
-  - Autenticación y seguridad
-
-- **Data Engineering**
-
-  - Modelamiento dimensional (Star Schema)
-  - Data Warehouse
-  - ETL / procesamiento de datos
-  - SQL avanzado
-
-- **Machine Learning & IA**
-
-  - Modelos predictivos
-  - Regresión lineal
-  - Integración de IA en productos
-
-- **Cloud & Integraciones**
-  - Arquitecturas cloud
-  - Integración de servicios
-  - Automatización
-
----
-
-## 🏆 Proyectos Destacados
-
-### 🔹 DW KApos
-
-**Data Warehouse completo**
-
-- Modelamiento dimensional
-- Procesos ETL
-- Análisis de datos estructurados
-
-### 🔹 Municipios a la Vanguardia (🏆 Proyecto ganador)
-
-Hackatón orientada a innovación pública y transformación digital.
-
-### 🔹 Obra Viva
-
-Proyecto desarrollado en hackatón **Seguridad sin Papeles**, enfocado en trazabilidad y procesos digitales.
-
-### 🔹 Casa Mía
-
-Proyecto de hackatón **Teletón**, con foco social y tecnológico.
-
-### 🔹 enMASKra2
-
-Plataforma con backend robusto y lógica de negocio avanzada.
-
----
-
-## 🧪 Formación
-
-- 🎓 **Bootcamp Data Engineering**
-- 🎓 Ingeniería Informática (en curso)
-- 🧠 Aprendizaje continuo en:
-  - Arquitectura de datos
-  - Backend moderno
-  - Cloud & DevTools
-
----
-
-## 🛠️ Stack Tecnológico
-
-**Lenguajes & Frameworks**
-
+- React 19
 - TypeScript
-- JavaScript
-- Python
-- React
+- Vite
+- React Router 7
+- Tailwind CSS 4
 
-**Backend & Data**
+## Enfoque de diseño
 
-- SQL
-- Data Warehouse
-- ETL
-- APIs REST
+- interfaz editorial y contemporánea
+- jerarquía visual fuerte
+- estructura pensada para lectura rápida por reclutadores, clientes o equipos técnicos
+- base preparada para evolucionar a contenido real y despliegue productivo
 
-**Otros**
+## Diferenciales
 
-- Git / GitHub
-- Cloud Platforms
-- Arquitecturas escalables
+- No es un template genérico: el foco está en construir una identidad profesional más creíble y mejor alineada con tus proyectos reales.
+- Está pensado como una herramienta de posicionamiento laboral, no solo como ejercicio visual.
+- La base técnica es moderna, liviana y apta para despliegue sencillo.
 
----
+## Estado del proyecto
 
-## 📁 Estructura del Proyecto
+Portfolio en evolución. Actualmente funciona como base visual y estructural para consolidar una versión final con información real, proyectos mejor descritos y despliegue en producción.
+
+## Cómo ejecutarlo
 
 ```bash
-portfolio-pro/
-├── public/
-│   ├── og.png
-│   └── cv/
-├── src/
-│   ├── components/
-│   ├── pages/
-│   ├── content/
-│   └── main.tsx
-├── index.html
-└── README.md
-🌐 Redes y Contacto
-LinkedIn: https://www.linkedin.com/in/cabarcan
-
-GitHub: https://github.com/cabarcn
-
-Email: cristopher.abarca.navarro@gmail.com
+git clone https://github.com/cabarcn/portafolio.git
+cd portafolio
+pnpm install
+pnpm dev
 ```
+
+Para generar build de producción:
+
+```bash
+pnpm build
+```
+
+## Despliegue
+
+Por su stack, es una buena base para despliegue estático o frontend en plataformas como Azure Static Web Apps, entre otras alternativas.
+
+## Próximos pasos
+
+- reemplazar contenido mock por información definitiva
+- fortalecer narrativa profesional de los proyectos
+- optimizar SEO, performance y metadatos sociales
+- publicar versión final en producción
+
+## Autor
+
+Cristopher Abarca
